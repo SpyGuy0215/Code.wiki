@@ -1,0 +1,1 @@
+Welcome to the Code wiki! This repo stores all the code I have ever made that is still saved, in the case of it being inaccessible to me or deleted. Read the wikis for any questions and keep on coding!
